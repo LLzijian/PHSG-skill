@@ -1,0 +1,25 @@
+name: phsg-figure
+version: 1.0.0
+description: 使用 Python 和 Matplotlib 绘制 PHSG 风格科研图。
+
+always_load:
+  - static/core/contract.md
+  - static/core/stance.md
+  - static/fragments/python.md
+
+references:
+  on_demand:
+    - condition: 复查 Arial Narrow + 微软雅黑 字体正确设置的原理、陷阱与中英文混排处理
+      path: references/font-setup.md
+    - condition: 复查刻度仅在坐标轴侧(bottom/left)朝内、四边边框、热图刻度向外特例的实现
+      path: references/axes-spines.md
+    - condition: 复查图例优先放右上角内部、无边框的实现与替代位置
+      path: references/legends.md
+    - condition: 柱状/折线/散点/热图 等具体图表类型示例
+      path: references/chart-types.md
+    - condition: 主图、多面板布局、共享轴、panel label 等布局模式
+      path: references/common-patterns.md
+    - condition: 最终交付前、修订包、或含统计声明的图的审阅
+      path: references/qa-contract.md
+    - condition: PHSG 风格端到端示例与可复用模板
+      path: references/tutorials.md

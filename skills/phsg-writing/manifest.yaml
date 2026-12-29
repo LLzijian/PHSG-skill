@@ -1,0 +1,19 @@
+name: phsg-writing
+version: 1.1.0
+description: PHSG 论文写作及 Word 排版检查
+always_load:
+  - static/core/contract.md
+references:
+  on_demand:
+    - condition: 修订中文混排、数值单位空格或Word自动间距
+      path: references/spacing.md
+    - condition: 处理变量、单位、特征数、矢量和角标正斜体
+      path: references/symbols.md
+    - condition: 编辑 DOCX、生成或检查 MathType 公式
+      path: references/word-mathtype.md
+    - condition: 需要带粗斜体矢量和平方平均值的输入示例
+      path: references/example-equations.json
+scripts:
+  - scripts/audit_docx.py
+  - scripts/new_mathtype_bank.ps1
+  - scripts/embed_mathtype.py

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PHSG Writing"
+  short_description: "按 PHSG 规范检查 Word 论文中的中英文间距、单位、正斜体、上下标与 MathType 公式"
+  default_prompt: "请使用 $phsg-writing 按 PHSG 规范整理这篇 Word 论文，按中文混排规范处理数字、英文和单位的间距，保留原有数据、图表和引用。"

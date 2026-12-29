@@ -1,0 +1,10 @@
+[
+  {
+    "type": "mathml",
+    "value": "<math xmlns='http://www.w3.org/1998/Math/MathML' display='block'><mrow><mi mathvariant='bold-italic'>v</mi><mo>=</mo><mi mathvariant='italic'>k</mi><mi mathvariant='bold-italic'>u</mi></mrow></math>"
+  },
+  {
+    "type": "mathml",
+    "value": "<math xmlns='http://www.w3.org/1998/Math/MathML' display='block'><mrow><mo>〈</mo><msup><mi>x</mi><mn>2</mn></msup><mo>〉</mo><mo>=</mo><mfrac><mrow><msubsup><mi>x</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>x</mi><mn>2</mn><mn>2</mn></msubsup></mrow><mn>2</mn></mfrac></mrow></math>"
+  }
+]
