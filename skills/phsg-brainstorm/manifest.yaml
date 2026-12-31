@@ -1,0 +1,9 @@
+name: phsg-brainstorm
+version: 1.0.0
+description: PHSG 科研头脑风暴与研究方法设计
+references:
+  on_demand:
+    - condition: 独立生成研究路线或复核候选
+      path: references/roles.md
+    - condition: 比较相近工作或设计区分实验
+      path: references/evidence.md

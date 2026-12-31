@@ -1,0 +1,4 @@
+interface:
+  display_name: "PHSG-brainstorm"
+  short_description: "从不同学科提出竞争假设，核对文献，设计能区分这些假设的最小实验"
+  default_prompt: "请用 $phsg-brainstorm 围绕我的研究问题，独立提出不同机制，查找反例和相近工作，推荐一个能区分它们的最小实验。"
